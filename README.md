@@ -1,16 +1,21 @@
-# React + Vite
+# Responsive Image Gallery
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React gallery that renders image cards from an array of image data. Each card
+is a reusable component, and the responsive CSS grid adapts to narrow and wide
+screens.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+Run `npm run build` to create a production build.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project structure
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/data/images.js` contains the image URLs, titles, and descriptions.
+- `src/components/ImageGallery.jsx` maps the image data to cards.
+- `src/components/ImageCard.jsx` renders each image and its details.
+- `src/index.css` contains the responsive gallery styles.
